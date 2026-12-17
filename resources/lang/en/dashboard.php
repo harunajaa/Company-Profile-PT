@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'My Dashboard',
+    'tickets' => 'My Tickets',
+    'groups' => 'My Groups',
+    'search' => 'Search',
+    'create' => 'Create',
+    'assigned' => 'Assigned Tickets',
+    'pending' => 'Pending',
+    'on_hold' => 'On Hold',
+    'resolution' => 'Resolution Due',
+    'response' => 'Response Due',
+    'satisfaction' => 'Customer Satisfaction',
+    'positive' => 'Positive',
+    'neutral' => 'Neutral',
+    'negative' => 'Negative',
+    'consultations' => 'Pending Consultations',
+    'contacts' => 'Pending Contacts',
+    'resolved' => 'Resolved',
+    'search_placeholder' => 'Search by Name or Email',
+    'reply' => 'Reply / Process',
+    'consultation' => 'Consultation',
+    'contact_query' => 'Contact Query',
+];

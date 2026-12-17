@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net" agent="Antigravity">
+  <diagram id="indostorage-dfd-3-actors" name="DFD Level 0 (3 Hak Akses)">
+    <mxGraphModel dx="1138" dy="1291" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="box_guest" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;align=center;" value="Guest" vertex="1">
+          <mxGeometry height="75" width="170" x="475" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="box_applicant" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;align=center;" value="Pelamar" vertex="1">
+          <mxGeometry height="75" width="170" x="80" y="272.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ukkHeqOJ8rh9dRA-9XiH-4" edge="1" parent="1" source="proc_sys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ukkHeqOJ8rh9dRA-9XiH-1" value="">
+          <mxGeometry relative="1" x="0.07" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="460" />
+              <mxPoint x="560" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc_sys" parent="1" style="shape=ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;align=center;" value="Company Profile&lt;br&gt;PT Indostorage&lt;br&gt;Solusi Teknologi" vertex="1">
+          <mxGeometry height="200" width="200" x="460" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="box_admin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.8;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;align=center;" value="Admin" vertex="1">
+          <mxGeometry height="75" width="170" x="850" y="272.5" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_g_in" edge="1" parent="1" source="box_guest" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.4;endArrow=classic;endFill=1;fontSize=13;fontFamily=Times New Roman;fontColor=#000000;align=center;verticalAlign=bottom;labelBackgroundColor=none;entryX=0.617;entryY=-0.001;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.615;exitY=0.983;exitDx=0;exitDy=0;exitPerimeter=0;" target="proc_sys" value="- Data pesan kontak&lt;div&gt;- konsultasi bisnis&lt;/div&gt;&lt;div&gt;- lamaran kerja&lt;/div&gt;&lt;div&gt;- berkas CV PDF&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.4795" y="68" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_g_out" edge="1" parent="1" source="proc_sys" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.4;endArrow=classic;endFill=1;fontSize=13;fontFamily=Times New Roman;fontColor=#000000;align=center;verticalAlign=top;labelBackgroundColor=none;exitX=0.415;exitY=-0.001;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.399;entryY=0.986;entryDx=0;entryDy=0;entryPerimeter=0;" target="box_guest" value="- Informasi profil&lt;br&gt;- layanan&lt;div&gt;- portofolio&lt;br&gt;- notif tunggu validasi CV&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.2326" y="73" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_p_in" edge="1" parent="1" source="box_applicant" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.4;endArrow=classic;endFill=1;fontSize=13;fontFamily=Times New Roman;fontColor=#000000;align=center;verticalAlign=bottom;labelBackgroundColor=none;entryX=0.006;entryY=0.4;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="proc_sys" value="- Kredensial login&lt;div&gt;- konfirmasi / reschedule&lt;/div&gt;&lt;div&gt;- ubah profil&lt;/div&gt;&lt;div&gt;- ajukan lamaran baru&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.0043" as="geometry">
+            <mxPoint y="-6" as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_p_out" edge="1" parent="1" source="proc_sys" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.4;endArrow=classic;endFill=1;fontSize=13;fontFamily=Times New Roman;fontColor=#000000;align=center;verticalAlign=top;labelBackgroundColor=none;" target="box_applicant" value="- Status stepper 4 tahap&lt;div&gt;- jadwal wawancara &amp;amp; (.ICS)&lt;/div&gt;&lt;div&gt;- riwayat &amp;amp; info cooldown&lt;/div&gt;&lt;div&gt;- unduh berkas CV&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="6" as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_a_in" edge="1" parent="1" source="box_admin" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.4;endArrow=classic;endFill=1;fontSize=13;fontFamily=Times New Roman;fontColor=#000000;align=center;verticalAlign=bottom;labelBackgroundColor=none;exitX=-0.013;exitY=0.223;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.4;entryDx=0;entryDy=0;entryPerimeter=0;" target="proc_sys" value="- Validasi CV &amp;amp; aktivasi akun&lt;div&gt;- update 8 status &amp;amp; jadwal WIB&lt;/div&gt;&lt;div&gt;- respon konsultasi &amp;amp; pesan&lt;/div&gt;&lt;div&gt;- atur cooldown &amp;amp; SMTP&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.0104" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="780" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_a_out" edge="1" parent="1" source="proc_sys" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.4;endArrow=classic;endFill=1;fontSize=13;fontFamily=Times New Roman;fontColor=#000000;align=center;verticalAlign=top;labelBackgroundColor=none;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.6;exitDx=0;exitDy=0;exitPerimeter=0;" target="box_admin" value="- Data pelamar &amp;amp; berkas CV&lt;div&gt;- pesan klien&lt;/div&gt;&lt;div&gt;- dashboard KPI&lt;/div&gt;&lt;div&gt;- laporan PDF &amp;amp; Excel&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.0062" as="geometry">
+            <mxPoint y="6" as="offset" />
+            <Array as="points">
+              <mxPoint x="780" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ukkHeqOJ8rh9dRA-9XiH-1" parent="1" style="line;strokeWidth=1;rotatable=0;dashed=0;labelPosition=right;align=left;verticalAlign=middle;spacingTop=0;spacingLeft=6;points=[];portConstraint=eastwest;labelPerimeter=1;fontFamily=Times New Roman;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="10" width="150" x="470" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="ukkHeqOJ8rh9dRA-9XiH-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=13;" value="Cetak Rekap Gabungan&lt;div&gt;Cetak Laporan Pelamar&lt;/div&gt;&lt;div&gt;Cetak Laporan Konsultasi&lt;/div&gt;&lt;div&gt;Cetak Laporan Pesan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="470" y="487.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ukkHeqOJ8rh9dRA-9XiH-3" parent="1" style="line;strokeWidth=1;rotatable=0;dashed=0;labelPosition=right;align=left;verticalAlign=middle;spacingTop=0;spacingLeft=6;points=[];portConstraint=eastwest;labelPerimeter=1;fontFamily=Times New Roman;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="10" width="150" x="470" y="537.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

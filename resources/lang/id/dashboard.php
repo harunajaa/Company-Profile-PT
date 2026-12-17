@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'My Dashboard',
+    'tickets' => 'Tiket Saya',
+    'groups' => 'Grup Saya',
+    'search' => 'Cari',
+    'create' => 'Buat',
+    'assigned' => 'Tiket yang Ditugaskan',
+    'pending' => 'Pending',
+    'on_hold' => 'On Hold',
+    'resolution' => 'Batas Resolusi',
+    'response' => 'Batas Respons',
+    'satisfaction' => 'Kepuasan Pelanggan',
+    'positive' => 'Positif',
+    'neutral' => 'Netral',
+    'negative' => 'Negatif',
+    'consultations' => 'Konsultasi Pending',
+    'contacts' => 'Kontak Pending',
+    'resolved' => 'Selesai',
+    'search_placeholder' => 'Cari berdasarkan Nama atau Email',
+    'reply' => 'Balas / Proses',
+    'consultation' => 'Konsultasi',
+    'contact_query' => 'Pertanyaan Kontak',
+];
